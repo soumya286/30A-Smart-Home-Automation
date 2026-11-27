@@ -1,0 +1,12 @@
+﻿# KiCad history and temporary files
+.history/
+**/.history/
+*.kicad_prl
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.tmp
